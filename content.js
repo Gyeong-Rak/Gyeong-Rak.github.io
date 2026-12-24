@@ -21,12 +21,11 @@ window.SITE = {
     ],
     // icon: email | cv | cap | lab | scholar | github | linkedin | x | youtube
     links: [
-      { icon: "cap",      label: "Lab (LARR)", url: "https://larr.snu.ac.kr/" },
+      { icon: "cap",      label: "Google Scholar", url: "https://scholar.google.com/citations?user=v7EhoOcAAAAJ&hl=en" },
       { icon: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/gyeongrak-choe-816851371/" },
       { icon: "github",   label: "GitHub",   url: "https://github.com/Gyeong-Rak" },
       { icon: "x",        label: "X",        url: "https://x.com/GyeongrakChoe" },
       // { icon: "cv",      label: "Curriculum Vitae", url: "files/cv.pdf" },
-      // { icon: "scholar", label: "Google Scholar",   url: "https://scholar.google.com/..." },
     ],
   },
 
@@ -76,15 +75,15 @@ window.SITE = {
     {
       title: "Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback",
       authors: [
-        "J. Lee*", "J. Seo*", "S. Cho*", { name: "G. Choe" },
-        "Y. Wang", "B. Saravanan",
-        { name: "J.-B. Huang", url: "https://jbhuang0604.github.io/" },
-        { name: "F. Huang", url: "https://furong-huang.com/" },
-        { name: "S. Scherer", url: "https://theairlab.org/team/sebastian/" },
-        { name: "G. Shi", url: "https://www.gshi.me/" },
-        { name: "H. J. Kim", url: "https://scholar.google.co.kr/citations?user=TLQUwIMAAAAJ&hl=en" },
-        "S. Lee",
-        { name: "D. Lee", url: "https://dongjaelee95.github.io/" },
+        "Jaewoo Lee*", "Jeongyeon Seo*", "Sihyun Cho*", { name: "Gyeongrak Choe" },
+        "Yutong Wang", "Bavin Saravanan",
+        { name: "Jia-Bin Huang", url: "https://jbhuang0604.github.io/" },
+        { name: "Furong Huang", url: "https://furong-huang.com/" },
+        { name: "Sebastian Scherer", url: "https://theairlab.org/team/sebastian/" },
+        { name: "Guanya Shi", url: "https://www.gshi.me/" },
+        { name: "H. Jin Kim", url: "https://scholar.google.co.kr/citations?user=TLQUwIMAAAAJ&hl=en" },
+        "Seungjae Lee",
+        { name: "Dongjae Lee", url: "https://dongjaelee95.github.io/" },
       ],
       venue: "Preprint",
       year: 2026,
