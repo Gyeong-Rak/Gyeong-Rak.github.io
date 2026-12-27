@@ -43,6 +43,7 @@ window.SITE = {
   // ---------------------------------------------------------------
   newsVisible: 5,
   news: [
+    { date: "Dec. 2026", text: 'Our paper <a href="https://arxiv.org/abs/2612.41439">Seasoned Place</a>, a real-world benchmark of spatial understanding for robots that repeatedly operate in one place, is now on arXiv.' },
     { date: "Mar. 2026", text: 'Started the integrated M.S./Ph.D. program in the Interdisciplinary Program in Artificial Intelligence at <a href="https://en.snu.ac.kr/">Seoul National University</a> and joined <a href="https://larr.snu.ac.kr/">LARR</a>.' },
     { date: "Feb. 2026", text: 'Received the B.S. degree in Aerospace Engineering from <a href="https://en.snu.ac.kr/">Seoul National University</a>.' },
     { date: "Sep. 2025", text: 'Began an exchange semester at the <a href="https://www.washington.edu/">University of Washington</a>.' },
@@ -72,6 +73,29 @@ window.SITE = {
   // ---------------------------------------------------------------
   publicationNote: "* equal contribution &nbsp;/&nbsp; highlighted rows indicate representative papers",
   publications: [
+    {
+      title: "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+      authors: [
+        { name: "Jonguk Cheon*", url: "https://tentothepowerof3.github.io/" },
+        { name: "Jeonghwa Heo*", url: "https://jeonghwaheo.github.io/" },
+        { name: "Seokjin Park", url: "https://seokjin0223.github.io/" },
+        { name: "Yeonsoo Park", url: "https://scholar.google.com/citations?user=GcEA69UAAAAJ&hl=en" },
+        { name: "Gyeongrak Choe" },
+        { name: "H. Jin Kim", url: "https://scholar.google.co.kr/citations?user=TLQUwIMAAAAJ&hl=en" },
+        { name: "Youngseok Jang†", url: "https://scholar.google.com/citations?user=7pvJoZoAAAAJ&hl=en" },
+      ],
+      note: "† project lead and corresponding author",
+      venue: "Preprint",
+      year: 2026,
+      media: "video/seasonedplace_teaser.mp4",
+      poster: "img/seasonedplace_poster.jpg",
+      links: [
+        { label: "Paper", url: "https://arxiv.org/abs/2612.41439" },
+        { label: "Website", url: "https://seasoned-place.github.io/" },
+        { label: "Code", url: "https://github.com/JeonghwaHeo/seasoned-place" },
+        { label: "Dataset", url: "https://huggingface.co/datasets/Y-Jang/seasoned-place" },
+      ],
+    },
     {
       title: "Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback",
       authors: [
@@ -163,5 +187,5 @@ window.SITE = {
   ],
 
   // 페이지 맨 아래 "Last updated" 날짜
-  lastUpdated: "Oct 8, 2026",
+  lastUpdated: "Dec 27, 2026",
 };
