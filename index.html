@@ -19,6 +19,20 @@
         })();
     </script>
     <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Google Analytics (GA4): 실제 사이트에서만 작동, 로컬 테스트는 집계 제외 -->
+    <script>
+        if (location.hostname === 'gyeong-rak.github.io') {
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { dataLayer.push(arguments); }
+            gtag('js', new Date());
+            gtag('config', 'G-BJ2B4GHPP7');
+
+            var gaScript = document.createElement('script');
+            gaScript.async = true;
+            gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-BJ2B4GHPP7';
+            document.head.appendChild(gaScript);
+        }
+    </script>
 </head>
 <body>
     <!-- Icon sprite: <svg class="link-icon"><use href="#icon-NAME"></use></svg> 로 사용 -->
