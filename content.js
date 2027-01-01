@@ -142,7 +142,6 @@ window.SITE = {
       links: [
         { label: "Paper", url: "https://arxiv.org/abs/2610.12549" },
         { label: "Website", url: "https://fly-by-code.github.io/" },
-        { label: "Video", url: "video/real_cabinet_film_v12_labels_20261008.mp4" },
       ],
     },
   ],
