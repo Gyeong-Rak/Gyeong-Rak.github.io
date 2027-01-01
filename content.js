@@ -9,7 +9,7 @@ window.SITE = {
   // 프로필
   // ---------------------------------------------------------------
   profile: {
-    name: "Gyeongrak (GR) Choe",
+    name: "Gyeongrak Choe",
     // 논문 저자 목록에서 굵게+밑줄 처리할 이름 표기들
     selfNames: ["G. Choe", "Gyeongrak Choe"],
     photo: "img/profile2-web.jpg",
