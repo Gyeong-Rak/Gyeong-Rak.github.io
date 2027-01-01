@@ -74,6 +74,27 @@ window.SITE = {
   publicationNote: "* equal contribution &nbsp;/&nbsp; highlighted rows indicate representative papers",
   publications: [
     {
+      title: "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      authors: [
+        { name: "Gyeongrak Choe*" },
+        { name: "Yeonsoo Park*", url: "https://scholar.google.com/citations?user=GcEA69UAAAAJ&hl=en" },
+        { name: "Jeonghwa Heo", url: "https://jeonghwaheo.github.io/" },
+        { name: "Jonguk Cheon", url: "https://tentothepowerof3.github.io/" },
+        { name: "H. Jin Kim", url: "https://scholar.google.co.kr/citations?user=TLQUwIMAAAAJ&hl=en" },
+        { name: "Youngseok Jang†", url: "https://scholar.google.com/citations?user=7pvJoZoAAAAJ&hl=en" },
+      ],
+      note: "† project lead and corresponding author",
+      venue: "Preprint",
+      year: 2026,
+      media: "video/first_teaser.mp4",
+      poster: "img/first_poster.jpg",
+      featured: true,
+      links: [
+        { label: "Paper", url: "https://arxiv.org/abs/2612.51199" },
+        { label: "Website", url: "https://first-real2sim.github.io/" },
+      ],
+    },
+    {
       title: "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
       authors: [
         { name: "Jonguk Cheon*", url: "https://tentothepowerof3.github.io/" },
@@ -187,5 +208,5 @@ window.SITE = {
   ],
 
   // 페이지 맨 아래 "Last updated" 날짜
-  lastUpdated: "Dec 27, 2026",
+  lastUpdated: "Jan 1, 2027",
 };
